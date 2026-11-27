@@ -5,7 +5,7 @@ In this exercise, you will load court cases into HorizonDB and prepare keyword, 
 ## Before you begin
 
 1. Complete [Part 0](0-sign-in.md) and [Part 1](1-connect.md). Use the provisioned lab VM, HorizonDB instance, and Microsoft Foundry deployments.
-1. In VS Code, open the lab repository. On the lab VM, the folder is `C:\Users\LabUsers\source\repos\ignite26-LAB692`.
+1. In VS Code, open the lab repository. On the lab VM, the folder is `C:\Users\LabUsers\source\repos\frontiertour-ILL392`.
 1. Keep this guide open beside the notebook. Each code cell has a visible label such as **Task 1 Cell 1**. Cell numbering starts at 1 within each task.
 
 > [!IMPORTANT]
