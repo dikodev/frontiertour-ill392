@@ -29,17 +29,17 @@ Sign in to your lab VM with the following credentials:
 
 Attendee instructions are in separate Markdown guides. Each guide includes an exercise overview, numbered tasks, background notes, expected results, and next steps.
 
-Start with [Part 0](instructions/0-sign-in.md), then follow the guides in order. For Parts 2 and 3, keep the guide open beside its notebook in VS Code. The notebooks contain executable code and short section links, not the full instructions.
+Start with [Part 0](instructions/0-sign-in.md), then follow the guides in order. For Parts 2 and 3, keep the guide open beside its notebook in VS Code. The notebooks contain executable code and task/cell labels, not instructions or links to the guides.
 
 | Guide | Execution notebook |
 | --- | --- |
-| [Part 2 - Data setup](instructions/2-data-setup.md) | [1-data-setup.ipynb](instructions/1-data-setup.ipynb) |
-| [Part 3 - Application development](instructions/3-app-development.md) | [2-app-development.ipynb](instructions/2-app-development.ipynb) |
-| [Optional - HorizonDB diagnostics](instructions/4-diagnostics.md) | [3-diagnostics.ipynb](instructions/3-diagnostics.ipynb) |
+| [Part 2 - Data setup](instructions/2-data-setup.md) | [1-data-setup.ipynb](code/1-data-setup.ipynb) |
+| [Part 3 - Application development](instructions/3-app-development.md) | [2-app-development.ipynb](code/2-app-development.ipynb) |
+| [Optional - HorizonDB diagnostics](instructions/4-diagnostics.md) | [3-diagnostics.ipynb](code/3-diagnostics.ipynb) |
 
 Parts 2 and 3 include every notebook cell in sequence: model tests and data previews, individual tool tests, incremental agent runs, the complete agent, memory, the chat interface, and failover.
 
-Each task starts with a short goal, followed by numbered actions and brief feature notes. The data setup guide includes instructions for opening the repository and selecting the lab Python kernel. Tasks identify code cells by their order among executable cells, starting at **1**, and by a distinctive line or function name. Follow the steps and inspect each result before continuing, rather than selecting **Run All**; the memory exercise requires multiple turns before launching the chat interface.
+Each task starts with a short goal, followed by numbered actions and brief feature notes. The data setup guide includes instructions for opening the repository and selecting the lab Python kernel. Tasks identify code cells by labels such as **Task 1 Cell 1**, with cell numbering restarting for each task. Follow the steps and inspect each result before continuing, rather than selecting **Run All**; the memory exercise requires multiple turns before launching the chat interface.
 
 ### On your own
 

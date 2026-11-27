@@ -5,7 +5,7 @@ In this exercise, you will check database connectivity, managed model aliases, A
 ## Before you begin
 
 1. Complete [Part 2: Data setup](2-data-setup.md).
-1. Open [3-diagnostics.ipynb](3-diagnostics.ipynb) in VS Code and select your lab Python kernel.
+1. Open [3-diagnostics.ipynb](../code/3-diagnostics.ipynb) in VS Code and select your lab Python kernel.
 1. Keep this guide open beside the notebook. These optional checks inspect the existing database; they do not repair its configuration.
 
 ## Setup and scope
@@ -14,11 +14,11 @@ Run these optional checks after Notebook 1. They are read-only except for openin
 connections. The notebook reports managed model aliases, AI Pipeline state, sink integrity,
 DiskANN readiness, and source/sink linkage.
 
-1. Run notebook code cell **1** to load the environment and configure the database connection before Task 1.
+1. Run **Task 1 Cell 1** to load the environment and configure the database connection before the connectivity checks.
 
 ## Task 1: Connectivity, extensions, and managed aliases
 
-**Notebook code cell: 2.** Run this cell when instructed below.
+**Notebook cell: Task 1 Cell 2.** Run this cell when instructed below.
 
 The first referenced cell begins with `with psycopg.connect(**DB_CONFIG, autocommit=True) as conn, conn.cursor() as cur:`.
 
@@ -26,7 +26,7 @@ Expected lab aliases are `lab-chat` and `lab-embedding`, registered in Notebook 
 
 ## Task 2: Pipeline definition and run state
 
-**Notebook code cell: 3.** Run this cell when instructed below.
+**Notebook cell: Task 2 Cell 1.** Run this cell when instructed below.
 
 The first referenced cell begins with `with psycopg.connect(**DB_CONFIG, autocommit=True) as conn, conn.cursor() as cur:`.
 
@@ -35,7 +35,7 @@ when `pg_durable` is installed and `df.instances` is available.
 
 ## Task 3: Sink rows, embeddings, and linkage
 
-**Notebook code cell: 4.** Run this cell when instructed below.
+**Notebook cell: Task 3 Cell 1.** Run this cell when instructed below.
 
 The first referenced cell begins with `with psycopg.connect(**DB_CONFIG, autocommit=True) as conn, conn.cursor() as cur:`.
 
@@ -44,7 +44,7 @@ filter fields, no source cases without chunks, and no orphaned `doc_id` values.
 
 ## Task 4: DiskANN index readiness
 
-**Notebook code cell: 5.** Run this cell when instructed below.
+**Notebook cell: Task 4 Cell 1.** Run this cell when instructed below.
 
 The first referenced cell begins with `with psycopg.connect(**DB_CONFIG, autocommit=True) as conn, conn.cursor() as cur:`.
 
